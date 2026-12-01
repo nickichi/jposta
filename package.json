@@ -2,7 +2,7 @@
 	"name": "jposta",
 	"description": "郵便番号から住所を検索するライブラリ。Library for Japanese postal code to address. ES6, Promise based, TypeScript ready, React friendly, without any dependencies.",
 	"license": "MIT",
-	"version": "0.6.0",
+	"version": "0.6.1",
 	"type": "module",
 	"files": [
 		"dist"
